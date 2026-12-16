@@ -1,9 +1,14 @@
 # PHPCompatibilityJoomla
 
+<div aria-hidden="true">
+
 [![Latest Stable Version](https://img.shields.io/packagist/v/phpcompatibility/phpcompatibility-joomla?label=stable)][packagist]
 [![Latest Unstable Version](https://img.shields.io/packagist/v/phpcompatibility/phpcompatibility-joomla?include_prereleases&label=pre-release)][packagist]
 [![License](https://img.shields.io/github/license/PHPCompatibility/PHPCompatibilityJoomla?color=00a7a7)](https://github.com/PHPCompatibility/PHPCompatibilityJoomla/blob/master/LICENSE)
 [![Build Status](https://github.com/PHPCompatibility/PHPCompatibilityJoomla/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/PHPCompatibility/PHPCompatibilityJoomla/actions/workflows/ci.yml)
+
+</div>
+
 
 Using PHPCompatibilityJoomla, you can analyse the codebase of a Joomla-based project for PHP cross-version compatibility.
 
